@@ -109,3 +109,17 @@ The overall **VERDICT** is `INVALID` if any check failed, `VALID` if syntax and 
 - Some mail servers are **catch-all** (they accept every recipient), so `VALID` from SMTP means "not rejected", not a guarantee the mailbox exists.
 - Some servers **greylist** or rate-limit verification attempts; those show as `UNKNOWN`. Keep batches small and don't hammer the same domain repeatedly.
 - Only use the SMTP probe against addresses you have a legitimate reason to verify (e.g. cleaning your own subscriber list).
+
+## Support & Contributions
+
+Thank you for using email-verifier! ❤️
+
+This tool is built and maintained with care, and every bit of support means the world. Whether you contribute code, report a bug, improve the docs, or simply share the project with others — you are helping make it better for everyone, and your time and effort are deeply appreciated.
+
+If this tool saved you some time and you'd like to say thanks, you can buy me a coffee:
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow?logo=buymeacoffee)](https://www.buymeacoffee.com/abdeali.c)
+
+☕ **[buymeacoffee.com/abdeali.c](https://www.buymeacoffee.com/abdeali.c)**
+
+Every coffee fuels future improvements — thank you for your generosity! 🙏
