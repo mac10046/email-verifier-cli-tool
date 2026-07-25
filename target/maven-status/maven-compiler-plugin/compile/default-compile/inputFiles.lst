@@ -1,0 +1,9 @@
+D:\projects\email-verifier\src\main\java\com\emailverifier\check\MxCheck.java
+D:\projects\email-verifier\src\main\java\com\emailverifier\check\RegexCheck.java
+D:\projects\email-verifier\src\main\java\com\emailverifier\check\SmtpCheck.java
+D:\projects\email-verifier\src\main\java\com\emailverifier\CliOptions.java
+D:\projects\email-verifier\src\main\java\com\emailverifier\ConsoleReporter.java
+D:\projects\email-verifier\src\main\java\com\emailverifier\Main.java
+D:\projects\email-verifier\src\main\java\com\emailverifier\model\CheckStatus.java
+D:\projects\email-verifier\src\main\java\com\emailverifier\model\VerificationResult.java
+D:\projects\email-verifier\src\main\java\com\emailverifier\Verifier.java

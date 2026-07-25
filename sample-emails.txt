@@ -1,0 +1,11 @@
+# Sample input file — one email per line, '#' lines and blanks are ignored
+support@google.com
+support@apple.com
+contact@github.com
+bad@@syntax..com
+no-at-sign.example.com
+someone@this-domain-does-not-exist-xyz123.com
+hello@microsoft.com
+info@wikipedia.org
+trailing.dot.@example.com
+user@sub.mail.yahoo.com
